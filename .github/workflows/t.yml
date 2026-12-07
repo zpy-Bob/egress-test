@@ -1,0 +1,8 @@
+name: t
+on:
+  workflow_dispatch:
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok && curl -s --max-time 10 https://ipinfo.io/json
